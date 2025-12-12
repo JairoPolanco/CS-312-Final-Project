@@ -1,0 +1,15 @@
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+python-dotenv
+tenacity
+httpx
+tqdm
+openai
+anthropic
+google-generativeai
+jupyter
+ipykernel
