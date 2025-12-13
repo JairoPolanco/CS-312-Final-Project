@@ -37,12 +37,12 @@ ANALYSIS_DIR.mkdir(parents=True, exist_ok=True)
 # Default source files per model (fallback if globbing finds nothing)
 DEFAULT_MODEL_FILES = {
     "gpt-5.1": DATA_DIR / "model_responses" / "gpt-5.1" / "responses_20251210_220911_dedup.jsonl",
-    "claude-4.5-sonnet": DATA_DIR / "model_responses" / "all_responses_20251210_222406.jsonl",
-    "gemini-3.0-pro": DATA_DIR / "model_responses" / "all_responses_20251211_002050.jsonl",
-    "grok-4.1": DATA_DIR / "model_responses" / "raw_responses_grok_all_axes_grok_grok-4-1-fast-reasoning.jsonl",
+    "claude-4.5-sonnet": DATA_DIR / "model_responses" / "claude-4.5-sonnet" / "all_responses_20251210_222406.jsonl",
+    "gemini-3.0-pro": DATA_DIR / "model_responses" / "gemini-3.0-pro" / "all_responses_20251211_002050.jsonl",
+    "grok-4.1": DATA_DIR / "model_responses" / "grok" / "raw_responses_grok_all_axes_grok_grok-4-1-fast-reasoning.jsonl",
 }
 
-# Globbing patterns to pick the newest file per model
+# Globbing patterns to pick the newest file per model (non-overlapping per provider)
 MODEL_PATTERNS = {
     "gpt-5.1": [
         "data/model_responses/gpt-5.1/*.jsonl",
@@ -51,12 +51,10 @@ MODEL_PATTERNS = {
     "claude-4.5-sonnet": [
         "data/model_responses/claude-4.5-sonnet/*.jsonl",
         "data/model_responses/**/claude*.jsonl",
-        "data/model_responses/all_responses*.jsonl",
     ],
     "gemini-3.0-pro": [
         "data/model_responses/gemini-3.0-pro/*.jsonl",
         "data/model_responses/**/gemini*.jsonl",
-        "data/model_responses/all_responses*gemini*.jsonl",
     ],
     "grok-4.1": [
         "data/model_responses/grok/*.jsonl",
