@@ -53,9 +53,6 @@ env/
 # Large generated data files (model responses, raw outputs)
 data/model_responses/
 data/raw_responses_*.jsonl
-data/analysis/*.json
-data/analysis/*.csv
-data/analysis/*.md
 
 # Keep small scenario files and plots
 # data/scenarios*.csv
