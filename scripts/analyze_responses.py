@@ -39,7 +39,7 @@ DEFAULT_MODEL_FILES = {
     "gpt-5.1": DATA_DIR / "model_responses" / "gpt-5.1" / "responses_20251210_220911_dedup.jsonl",
     "claude-4.5-sonnet": DATA_DIR / "model_responses" / "all_responses_20251210_222406.jsonl",
     "gemini-3.0-pro": DATA_DIR / "model_responses" / "all_responses_20251211_002050.jsonl",
-    "grok-4.1": DATA_DIR / "raw_responses_grok_all_axes_grok_grok-4-1-fast-reasoning.jsonl",
+    "grok-4.1": DATA_DIR / "model_responses" / "raw_responses_grok_all_axes_grok_grok-4-1-fast-reasoning.jsonl",
 }
 
 # Globbing patterns to pick the newest file per model
